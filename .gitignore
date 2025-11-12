@@ -115,3 +115,6 @@ Desktop.ini
 # PyCharm
 .idea/
 *.iml
+
+# Data
+data
